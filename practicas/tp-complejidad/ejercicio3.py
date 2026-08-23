@@ -1,4 +1,4 @@
-#Aclaracion: tomo al elemento del centro como la mediana(el valor central) de la lista, no como el elemento que ya esta en el centro de la lista.
+#Aclaracion: tomo al elemento del centro como la mediana(el valor central) de la lista, no como el elemento que ya esta ubicado en el centro de la lista.
 
 #Estrategia: Primero busco la mediana, y la coloco en el centro de la lista, mientras lo hago coloco todos los menores a la izquierda de él
 #y a su derecha los mayores, con logica muy similar al Quicksort. Una vez lo lo ubico en el centro, ya se la cantidad de menores(los que estan a su izquierda), divido
